@@ -1,0 +1,127 @@
+@media (max-width: 992px) {
+
+    .hero h1 {
+
+        font-size: 45px;
+    }
+
+    .details-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .hero {
+
+        padding-top: 110px;
+
+        background-attachment: scroll;
+    }
+
+
+    .hero h1 {
+
+        font-size: 38px;
+    }
+
+
+    .hero-content > p {
+
+        font-size: 15px;
+    }
+
+
+    .search-box {
+
+        flex-direction: column;
+
+        border-radius: 20px;
+
+        gap: 5px;
+    }
+
+
+    .search-box button {
+
+        padding: 13px;
+    }
+
+
+    .weather-dashboard {
+
+        padding: 22px;
+
+        margin-left: 10px;
+
+        margin-right: 10px;
+    }
+
+
+    .main-weather {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 25px;
+    }
+
+
+    .temperature-section h1 {
+
+        font-size: 50px;
+    }
+
+
+    .details-grid {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .extra-info {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .insight-card {
+
+        margin-left: 10px;
+
+        margin-right: 10px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+
+        font-size: 32px;
+    }
+
+
+    .details-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .weather-icon {
+
+        font-size: 55px;
+    }
+
+
+    .temperature-section h1 {
+
+        font-size: 45px;
+    }
+
+}
